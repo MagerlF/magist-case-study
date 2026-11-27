@@ -237,5 +237,16 @@ Zeitfenster von vier Minuten und anschließender Fragerunde.
 
 Dieses Repository enthält meine Analyse und Dokumentation.
 
-Eine zweite Fallstudie, diesmal mit Python:
-[eniac-discount-analysis](https://github.com/MagerlF/eniac-discount-analysis)
+---
+
+## Kontakt
+
+**E-Mail:** <!-- deine Adresse -->
+**LinkedIn:** <!-- dein Profil -->
+**GitHub:** [@MagerlF](https://github.com/MagerlF)
+
+---
+
+Weitere Fallstudien:
+[eniac-discount-analysis](https://github.com/MagerlF/eniac-discount-analysis) ·
+[eniac-ab-test](https://github.com/MagerlF/eniac-ab-test)
