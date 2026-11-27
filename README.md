@@ -241,9 +241,9 @@ Dieses Repository enthält meine Analyse und Dokumentation.
 
 ## Kontakt
 
-**E-Mail:** <!-- deine Adresse -->
-**LinkedIn:** <!-- dein Profil -->
+**LinkedIn:** [florianmagerl](https://linkedin.com/in/florianmagerl)
 **GitHub:** [@MagerlF](https://github.com/MagerlF)
+**Web:** [magerldigitalsolutions.de](https://magerldigitalsolutions.de)
 
 ---
 
